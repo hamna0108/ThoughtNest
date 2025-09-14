@@ -1,0 +1,14 @@
+<%- include("partials/header") %>
+
+<div class="edit-page">
+  <div class="edit-card">
+    <h1 class="edit-title">✏️ Edit Post</h1>
+    <form action="/edit/<%= index %>" method="POST" class="edit-form">
+      <input type="text" name="title" value="<%= post.title %>" class="edit-input" required>
+      <textarea name="content" class="edit-textarea" required><%= post.content %></textarea>
+      <button type="submit" class="btn-save">💾 Save Changes</button>
+    </form>
+  </div>
+</div>
+
+<%- include("partials/footer") %>

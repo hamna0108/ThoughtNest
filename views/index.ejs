@@ -1,0 +1,33 @@
+<%- include("partials/header") %>
+
+<main class="main-content">
+  <% if(posts.length === 0){ %>
+    <div class="no-posts">
+      <h1 class="no-posts-title">📝 No posts…</h1>
+      <p class="no-posts-text">Break the silence with your thoughts!</p>
+      <a href="/new" class="btn-create">➕ Create a Post</a>
+    </div>
+  <% } else { %>
+    <div class="post-list">
+      <% posts.forEach((post, index) => { %>
+        <div class="post-card">
+          <div class="post-header">
+            <h2><%= post.title %></h2>
+            <p class="date"><%= post.date %></p>
+          </div>
+          <p><%= post.content %></p>
+          <div class="post-actions">
+            <form action="/edit/<%= index %>" method="GET" style="display:inline;">
+               <button type="submit" class="btn-edit">✏️ Edit</button>
+            </form>
+           <form action="/delete/<%= index %>" method="POST" style="display:inline;">
+             <button type="submit" class="btn-delete">🗑️ Delete</button>
+           </form>
+          </div>
+        </div>
+      <% }) %>
+    </div>
+  <% } %>
+</main>
+
+<%- include("partials/footer.ejs") %>
