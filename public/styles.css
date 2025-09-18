@@ -7,10 +7,11 @@
 }
 
 body {
-  background-color: #355e3b;
+  background-color: #f7fafa; 
   color: #222;
   line-height: 1.6;
 }
+
 html, body {
   height: 100%;
   margin: 0;
@@ -23,15 +24,14 @@ html, body {
 }
 
 header {
-  background-color: #355e3b;
+  background-color: #264653; 
   color: white;
   padding: 12px 24px;
   box-shadow: 0 2px 6px rgba(0,0,0,0.2);
   position: sticky;
   top: 0;
   z-index: 1000;
-
-  border-bottom: 3px solid #a3d977; 
+  border-bottom: 3px solid #A6D6D6; 
 }
 
 .navbar {
@@ -42,14 +42,12 @@ header {
   margin: 0 auto;
 }
 
-
 .logo {
   font-size: 1.8rem;
   font-weight: bold;
   letter-spacing: 1px;
   color: white; 
 }
-
 
 .nav-links {
   list-style: none;
@@ -67,31 +65,18 @@ header {
 }
 
 .nav-links a:hover {
-  background-color: #a3d977;
+  background-color: #A6D6D6; 
   color: #222;
 }
 
-
-@media (max-width: 600px) {
-  .navbar {
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .nav-links {
-    flex-direction: column;
-    gap: 12px;
-  }
-}
-
-
+/* No posts */
 .no-posts {
   text-align: center;
   margin: 70px auto;
   padding: 40px;
   max-width: 650px;
   background: #fff; 
-  border: 2px dashed #a3d977; 
+  border: 2px dashed #A6D6D6; 
   border-radius: 16px;
   box-shadow: 0 6px 14px rgba(0,0,0,0.08);
 }
@@ -109,11 +94,10 @@ header {
   margin-bottom: 25px;
 }
 
-
 .btn-create {
   display: inline-block;
   padding: 14px 24px;
-  background: #4caf50; 
+  background: #2a9d8f; 
   color: white;
   font-size: 1.1rem;
   font-weight: bold;
@@ -123,46 +107,25 @@ header {
 }
 
 .btn-create:hover {
-  background: #355e3b; 
+  background: #264653; 
   color: #f3f8f2; 
 }
 
-@media (max-width: 600px) {
-  .no-posts {
-    margin: 40px 15px;
-    padding: 25px;
-  }
-
-  .no-posts-title {
-    font-size: 1.8rem;
-  }
-
-  .no-posts-text {
-    font-size: 1rem;
-  }
-
-  .btn-create {
-    width: 100%;
-    padding: 16px;
-    font-size: 1.1rem;
-  }
-}
-
 .footer {
-  background-color: #355e3b; 
+  background-color: #264653; 
   color: #f3f8f2; 
   text-align: center;
   padding: 20px;
   margin-top: 60px;
   font-size: 0.95rem;
-  border-top: 3px solid #a3d977; 
+  border-top: 3px solid #A6D6D6; 
+  margin-top: auto;
 }
 
 .footer p {
   margin: 0;
   letter-spacing: 0.5px;
 }
-
 
 .form-container {
   max-width: 550px;  
@@ -171,7 +134,6 @@ header {
   background: #ffffff;
   border-radius: 16px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  font-family: "Segoe UI", Tahoma, sans-serif;
 }
 .form-header {
   display: flex;
@@ -184,7 +146,7 @@ header {
 
 .form-header h1 {
   font-size: 1.5rem;
-  color: #2c3e50;
+  color: #264653;
   margin-right: 15px;
 }
 
@@ -218,10 +180,9 @@ header {
 
 .form-group input:focus,
 .form-group textarea:focus {
-  border-color: #16a085;
-  box-shadow: 0 0 4px rgba(22, 160, 133, 0.3);
+  border-color: #A6D6D6;
+  box-shadow: 0 0 4px rgba(166, 214, 214, 0.5);
 }
-
 
 .form-buttons {
   display: flex;
@@ -229,31 +190,32 @@ header {
   margin-top: 15px;
 }
 
-.btn-publish,
+.btn-publish {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  background: #A6D6D6;
+  color: #222;
+  transition: all 0.3s ease;
+}
+
+.btn-publish:hover {
+  background: #2a9d8f;
+  color: #fff;
+}
+
 .btn-cancel {
   padding: 12px 18px;
   border: none;
   border-radius: 12px;
   font-size: 1rem;
   cursor: pointer;
-  text-decoration: none;
-  text-align: center;
-  transition: all 0.3s ease;
-}
-
-
-.btn-publish {
-  background: #16a085;
-  color: #fff;
-}
-
-.btn-publish:hover {
-  background: #13856f;
-}
-
-.btn-cancel {
   background: #e74c3c;
   color: #fff;
+  transition: all 0.3s ease;
+  text-decoration: none;
 }
 
 .btn-cancel:hover {
@@ -269,20 +231,19 @@ header {
   padding: 0 15px;
 }
 
-
 .post-card {
-  background: #ffffff;
+  background: #264653; 
   border-radius: 12px;
   padding: 18px 20px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: #fff;
 }
 
 .post-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
 }
-
 
 .post-header {
   display: flex;
@@ -294,56 +255,61 @@ header {
 .post-card h2 {
   font-size: 1.2rem;
   font-weight: 600;
-  color: #222;
+  color: #ffffff;
   margin: 0;
 }
 
 .post-card .date {
   font-size: 0.8rem;
-  color: #777;
+  color: #d1d1d1;
   white-space: nowrap;
 }
 
-
 .post-card p {
   font-size: 0.95rem;
-  color: #444;
+  color: #f0f0f0;
   margin-bottom: 14px;
   line-height: 1.4;
   max-height: 85px;   
-  overflow-y: auto;    
-  padding-right: 5px;  
+  overflow-y: auto;
+  padding-right: 5px;
 }
 
 .post-actions {
   display: flex;
+  justify-content: flex-end;
   gap: 10px;
 }
 
-.btn-edit, .btn-delete {
+.btn-edit {
   padding: 6px 14px;
   border: none;
   border-radius: 6px;
   cursor: pointer;
   font-size: 0.85rem;
   font-weight: 500;
+  background: #2a9d8f;
+  color: #fff;
   transition: background 0.3s ease, transform 0.2s ease;
 }
 
-
-.btn-edit {
-  background: #ffcc00;
-  color: #222;
-}
 .btn-edit:hover {
-  background: #e6b800;
+  background: #2a9d8f;
   transform: scale(1.05);
 }
 
 .btn-delete {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
   background: #e63946;
   color: #fff;
+  transition: background 0.3s ease, transform 0.2s ease;
 }
+
 .btn-delete:hover {
   background: #c5303b;
   transform: scale(1.05);
@@ -351,13 +317,13 @@ header {
 
 @media (max-width: 900px) {
   .post-list {
-    grid-template-columns: repeat(2, 1fr); 
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 600px) {
   .post-list {
-    grid-template-columns: 1fr; 
+    grid-template-columns: 1fr;
   }
 }
 
@@ -378,13 +344,11 @@ header {
   text-align: center;
 }
 
-
 .edit-title {
   font-size: 1.8rem;
-  color: #355e3b; 
+  color: #264653; 
   margin-bottom: 25px;
 }
-
 
 .edit-input,
 .edit-textarea {
@@ -400,14 +364,13 @@ header {
 
 .edit-input:focus,
 .edit-textarea:focus {
-  border-color: #a3d977; 
+  border-color: #A6D6D6; 
 }
-
 
 .btn-save {
   display: inline-block;
   padding: 12px 24px;
-  background: #a3d977;
+  background: #A6D6D6;
   color: #222;
   font-size: 1.05rem;
   font-weight: bold;
@@ -418,6 +381,6 @@ header {
 }
 
 .btn-save:hover {
-  background: #355e3b;
-  color: #f3f8f2;
+  background: #2a9d8f;
+  color: #fff;
 }
